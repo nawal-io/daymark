@@ -14,3 +14,6 @@
 
 ## Test status
 Node syntax validation and Chromium DOM tests with simulated Google OAuth, session storage and Sheets API: rapid quest changes and 115 XP, simulated reload/session recovery, navigation, create/edit/delete, reflections, finance, all module report writes, stale Daily repair from legacy V5 log, day switching, API rejection/retry, conflict detection and explicit resolution, expired token/reconnect, mobile menu, logout. No browser JavaScript errors in the harness. The environment blocked real website navigation; the harness injects HTML/CSS/JS into Chromium and mocks external services, so live OAuth, actual Sheets batch behavior, browser CSP and true reload remain to be verified after deployment. No live user data was accessed or modified during packaging.
+
+## Changelog
+- Optimasi performa sinkronisasi data dengan database spreadsheet untuk mengurangi *latency*.
